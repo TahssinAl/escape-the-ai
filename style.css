@@ -1,0 +1,16 @@
+/* Allgemeines Design */
+body { background: #0d0d12; color: #f5f5f5; font-family: Arial, sans-serif; }
+html { scroll-behavior: smooth; }
+section { scroll-margin-top: 90px; }
+.navbar-brand { color: #b69aff; font-weight: bold; letter-spacing: 2px; }
+.hero { padding: 100px 20px; background: linear-gradient(135deg, #0d0d12, #241438); border-bottom: 2px solid #8b5cf6; }
+.hero h1 { font-size: clamp(36px, 7vw, 72px); font-weight: bold; letter-spacing: 4px; }
+.card { background: #191922; border: 1px solid #383044; border-radius: 10px; }
+h2 { color: #b69aff; margin-bottom: 20px; }
+.btn-purple { background: #7c3aed; color: white; }
+.btn-purple:hover { background: #6d28d9; color: white; }
+#countdown { font-family: monospace; font-size: clamp(48px, 12vw, 100px); font-weight: bold; color: #a78bfa; margin: 12px 0; }
+.accordion-item, .accordion-button { background: #191922; color: white; border-color: #383044; }
+.accordion-button:not(.collapsed) { background: #342052; color: #d8c5ff; }
+footer { color: #aaa; border-top: 1px solid #383044; }
+@media (max-width: 576px) { .hero { padding: 65px 15px; } .hero h1 { letter-spacing: 2px; } }
